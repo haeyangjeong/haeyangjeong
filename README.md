@@ -35,6 +35,7 @@
 | 4-2 | 🔗 [**BackTogether**](https://store.steampowered.com/app/5086830/BACK_TOGETHER/) | PC · Steam | 아트 | [![Steam](https://img.shields.io/badge/Steam-Store-1b2838?style=flat-square&logo=steam&logoColor=white)](https://store.steampowered.com/app/5086830/BACK_TOGETHER/) |
 | 5 | 🔗 [**Poltergeist**](https://github.com/haeyangjeong/Poltergeist) | Mobile | 기업협약 · 로고 · 캐릭터 컨셉 · UI · 스킬 시스템 | — |
 | 6 | 🔗 [**JowelRun**](https://github.com/haeyangjeong/JowelRun) | PC · Mobile | 개인 · 쿠키런 방식 러너 게임 (맵 테마 · 아이템 · UI · 사운드) | — |
+| 7 | 🔗 [**YouMeStory**](https://github.com/haeyangjeong/YouMeStory) | Mobile · Web | 개인 · 일본어 학습 비주얼노벨 (스토리 · 캐릭터 · UI · 연출) | — |
 
 ---
 
